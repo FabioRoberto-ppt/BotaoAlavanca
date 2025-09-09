@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="botão alavanca">
+  <meta name="keywords" content="html, CSS, Javascript">
+  <meta name="author" content="fabio roberto rocha filho">
+  <meta name="robots" content="index,follow">
+  <link rel="shortcut icon" href="img/icons8-power-off-button-16.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <title>Botão alavanca</title>
+</head>
+
+<body>
+  <div class="button">
+    <div class="toggle">
+      <input type="checkbox">
+    </div>
+    <div class="text"></div>
+  </div>
+
+  <script>
+    document.querySelector('.toggle').addEventListener('click', function () {
+      document.querySelector('.text').classList.toggle('check');
+    });
+  </script>
+
+</body>
+
+</html>
